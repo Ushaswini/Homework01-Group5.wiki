@@ -87,6 +87,9 @@ When user tries to logout, api uses Signout of Authorization.
 
 * Unlocking message
 
+Screenshots of database schema:
+![Meesages](https://drive.google.com/open?id=0B8mMehTRcu7sYkVRandQVjY0UjA)
+
 
 
 
