@@ -75,17 +75,17 @@ When user tries to logout, api uses Signout of Authorization.
 * Sunand  Deploying API to AWS
 * Ushaswini  API and Xamarin app Development
 
-**Tasks**
-Completed
+### Tasks
+**Completed**
 
-Signup
-Login
-Chat-room - Composing message, Replying to message, Deleting message
-API Development
+* Signup
+* Login
+* Chat-room - Composing message, Replying to message, Deleting message
+* API Development
 
-Not completed
+**Not completed**
 
-Unlocking message
+* Unlocking message
 
 
 
